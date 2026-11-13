@@ -2,7 +2,7 @@
   "name": "deployagram-nodejs-dont-forget-jest-msw-demo",
   "version": "0.0.1",
   "private": true,
-  "description": "Reads suggestions from a Kafka topic and calls the Emailer over HTTP. Service tests use Jest, testcontainers and MSW to stub the Emailer.",
+  "description": "Reads suggestions from a Kafka topic and calls the Emailer over HTTP. Service tests use Jest, testcontainers and MSW to stub the Emailer, and record its calls to the Deployagram Collector.",
   "license": "Unlicense",
   "type": "module",
   "engines": {
@@ -18,6 +18,12 @@
     "kafkajs": "^2.2.4"
   },
   "devDependencies": {
+    "@deployagram/api": "^1.0.0",
+    "@deployagram/core": "^1.0.0",
+    "@deployagram/environment": "^1.0.0",
+    "@deployagram/kafkajs": "^1.0.0",
+    "@deployagram/logger-client": "^1.0.0",
+    "@deployagram/msw": "^1.0.0",
     "@jest/globals": "^30.5.2",
     "@swc/core": "^1.16.22",
     "@swc/jest": "^0.2.39",
